@@ -379,26 +379,6 @@ app/src/main/java/com/example/coptimizer/
 - ✅ **Conflict-Aware**: Detects conflicts vs blind optimization
 - ✅ **Transparent**: Full audit trail vs black-box decisions
 
-## 🙏 Acknowledgments
-
-- **MPAndroidChart**: Professional charting library
-- **Room**: Modern database abstraction
-- **WorkManager**: Background task management
-- **Material Design**: UI component library
-- **Kotlin Coroutines**: Asynchronous programming
-- **Android Architecture Components**: MVVM support
-
-## 📞 Support
-
-For questions or issues:
-1. Check existing documentation
-2. Review code comments
-3. Create detailed issue reports
-4. Provide device and OS information
-
-## 🤝 Contributing
-
-Contributions are welcome! Please feel free to submit a Pull Request.
 
 ### Development Guidelines
 - Follow Kotlin coding standards
@@ -415,9 +395,6 @@ Contributions are welcome! Please feel free to submit a Pull Request.
 - Use coroutines for async operations
 - Document complex algorithms
 
-## 📄 License
-
-This project is licensed under the MIT License - see the LICENSE file for details.
 
 ---
 
