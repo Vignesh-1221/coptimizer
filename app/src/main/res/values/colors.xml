@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    
+    <!-- Modern Brand Accent - Vivid Violet (energetic) -->
+    <color name="primary_color">#FF6D28D9</color>
+    <color name="primary_dark">#FF5B21B6</color>
+    <color name="primary_light">#FF7C3AED</color>
+    
+    <!-- Status Colors -->
+    <color name="success_color">#FF22C55E</color>
+    <color name="warning_color">#FFF59E0B</color>
+    <color name="error_color">#FFEF4444</color>
+    <color name="info_color">#FF3B82F6</color>
+    
+    <!-- Modern Background colors - Light mode only -->
+    <color name="card_background">#FFFFFFFF</color>
+    <color name="info_background">#FFEFF6FF</color>
+    <color name="surface_background">#FFFFFFFF</color>
+    <color name="surface_variant">#FFF2F4F7</color>
+    <color name="card_dark_background">#FFFFFFFF</color>
+    
+    <!-- Modern Text colors -->
+    <color name="text_primary">#FF111827</color>
+    <color name="text_secondary">#FF4B5563</color>
+    <color name="text_tertiary">#FF9CA3AF</color>
+    
+    <!-- Status chip colors -->
+    <color name="status_active">#FF22C55E</color>
+    <color name="status_inactive">#FF9CA3AF</color>
+    <color name="status_granted">#FF3B82F6</color>
+    <color name="status_alert">#FFF59E0B</color>
+    
+    <!-- Status chip background colors -->
+    <color name="chip_background_active">#E8F5E9</color>
+    <color name="chip_background_inactive">#F3F4F6</color>
+    
+    <!-- Card shadow -->
+    <color name="card_shadow">#14000000</color>
+    
+    <!-- Navigation drawer text colors -->
+    <color name="nav_text_primary">#FF475569</color>
+    <color name="nav_text_secondary">#FF64748B</color>
+    
+    <!-- Navigation drawer colors -->
+    <color name="nav_header_background">#FF6D28D9</color>
+    <color name="nav_header_text">#FFFFFFFF</color>
+    <color name="nav_header_text_secondary">#FFE0E7FF</color>
+    
+    <!-- Accent colors -->
+    <color name="accent_blue">#FF3B82F6</color>
+    <color name="accent_green">#FF10B981</color>
+    <color name="accent_purple">#FF8B5CF6</color>
+    <color name="accent_orange">#FFF59E0B</color>
+    
+    <!-- Automation detection colors -->
+    <color name="confidence_high">#FF4CAF50</color>
+    <color name="confidence_medium">#FFFF9800</color>
+    <color name="confidence_low">#FFF44336</color>
+    
+    <color name="impact_high">#FFF44336</color>
+    <color name="impact_medium">#FFFF9800</color>
+    <color name="impact_low">#FF4CAF50</color>
+    
+    <!-- Evidence type colors -->
+    <color name="evidence_manifest">#FF2196F3</color>
+    <color name="evidence_dynamic">#FF9C27B0</color>
+    <color name="evidence_correlation">#FFFF5722</color>
+    <color name="evidence_known">#FF4CAF50</color>
+    <color name="evidence_impact">#FFF44336</color>
+    
+    <!-- Event type colors -->
+    <color name="event_detected">#FF2196F3</color>
+    <color name="event_run">#FF9C27B0</color>
+    <color name="event_setting">#FFFF5722</color>
+    <color name="event_network">#FF3F51B5</color>
+    <color name="event_cpu">#FFE91E63</color>
+    <color name="event_battery">#FFFF9800</color>
+    <color name="event_data">#FF00BCD4</color>
+    <color name="event_user">#FF4CAF50</color>
+    <color name="event_evidence">#FF673AB7</color>
+    <color name="event_confidence">#FF2196F3</color>
+    <color name="event_whitelist">#FF4CAF50</color>
+    <color name="event_suspicious">#FFF44336</color>
+    <color name="event_default">#FF757575</color>
+</resources>

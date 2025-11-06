@@ -1,0 +1,77 @@
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    tools:context="com.example.coptimizer.MainActivity">
+    
+    <item
+        android:id="@+id/optimizer_actions_menu"
+        android:orderInCategory="1"
+        android:title="Optimizer Actions"
+        android:icon="@drawable/ic_tune"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/quick_wins_menu"
+        android:orderInCategory="1"
+        android:title="Quick Wins"
+        android:icon="@drawable/ic_play_arrow"
+        app:showAsAction="never" />
+        
+    <item
+        android:id="@+id/permissions_menu"
+        android:orderInCategory="2"
+        android:title="Permissions"
+        android:icon="@drawable/ic_security"
+        app:showAsAction="never" />
+        
+    <item
+        android:id="@+id/debug_menu"
+        android:orderInCategory="3"
+        android:title="Debug"
+        android:icon="@drawable/ic_bug_report"
+        app:showAsAction="never" />
+        
+    <item
+        android:id="@+id/automation_detection_menu"
+        android:orderInCategory="4"
+        android:title="Automation Detection"
+        android:icon="@drawable/ic_automation"
+        app:showAsAction="never" />
+        
+    
+    <item
+        android:id="@+id/rules_menu"
+        android:orderInCategory="7"
+        android:title="Rules"
+        android:icon="@drawable/ic_tune"
+        app:showAsAction="never" />
+    
+    <item
+        android:id="@+id/export_data_menu"
+        android:orderInCategory="8"
+        android:title="Export Data"
+        android:icon="@drawable/ic_export"
+        app:showAsAction="never" />
+    
+    <item
+        android:id="@+id/settings_menu"
+        android:orderInCategory="9"
+        android:title="Settings"
+        android:icon="@drawable/ic_settings"
+        app:showAsAction="never" />
+    
+    <item
+        android:id="@+id/optimization_history_menu"
+        android:orderInCategory="10"
+        android:title="Optimization History"
+        android:icon="@drawable/ic_event"
+        app:showAsAction="never" />
+    
+    <item
+        android:id="@+id/scheduled_optimizations_menu"
+        android:orderInCategory="11"
+        android:title="Scheduled Optimizations"
+        android:icon="@drawable/ic_time"
+        app:showAsAction="never" />
+        
+</menu>

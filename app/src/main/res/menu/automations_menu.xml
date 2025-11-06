@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    
+    <item
+        android:id="@+id/action_scan"
+        android:title="Scan Now"
+        android:icon="@drawable/ic_scan"
+        app:showAsAction="always" />
+    
+    <item
+        android:id="@+id/action_settings"
+        android:title="Settings"
+        android:icon="@drawable/ic_settings"
+        app:showAsAction="never" />
+    
+    <item
+        android:id="@+id/action_export"
+        android:title="Export"
+        android:icon="@drawable/ic_export"
+        app:showAsAction="never" />
+    
+    <item
+        android:id="@+id/action_clear_whitelist"
+        android:title="Clear Whitelist"
+        android:icon="@drawable/ic_clear"
+        app:showAsAction="never" />
+    
+    <item
+        android:id="@+id/action_test_data"
+        android:title="Generate Test Data"
+        android:icon="@drawable/ic_scan"
+        app:showAsAction="never" />
+    
+    <item
+        android:id="@+id/action_clear_test_data"
+        android:title="Clear Test Data"
+        android:icon="@drawable/ic_clear"
+        app:showAsAction="never" />
+        
+</menu>

@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    
+    <group android:checkableBehavior="none">
+        <item
+            android:id="@+id/nav_home"
+            android:icon="@drawable/ic_android"
+            android:title="Home" />
+        
+        <item
+            android:id="@+id/nav_optimizer_actions"
+            android:icon="@drawable/ic_tune"
+            android:title="Optimizer Actions" />
+        
+        <item
+            android:id="@+id/nav_quick_wins"
+            android:icon="@drawable/ic_play_arrow"
+            android:title="Quick Wins" />
+        
+        <item
+            android:id="@+id/nav_automation_detection"
+            android:icon="@drawable/ic_automation"
+            android:title="Automation Detection" />
+        
+        <item
+            android:id="@+id/nav_rules"
+            android:icon="@drawable/ic_tune"
+            android:title="Rules" />
+        
+        <item
+            android:id="@+id/nav_optimization_history"
+            android:icon="@drawable/ic_event"
+            android:title="Optimization History" />
+        
+        <item
+            android:id="@+id/nav_scheduled_optimizations"
+            android:icon="@drawable/ic_time"
+            android:title="Scheduled Optimizations" />
+        
+        <item
+            android:id="@+id/nav_agent_history"
+            android:icon="@drawable/ic_notification"
+            android:title="Agent History" />
+    </group>
+    
+    <group android:checkableBehavior="none">
+        <item
+            android:id="@+id/nav_permissions"
+            android:icon="@drawable/ic_security"
+            android:title="Permissions" />
+        
+        <item
+            android:id="@+id/nav_export_data"
+            android:icon="@drawable/ic_export"
+            android:title="Export Data" />
+        
+        <item
+            android:id="@+id/nav_settings"
+            android:icon="@drawable/ic_settings"
+            android:title="Settings" />
+        
+        <item
+            android:id="@+id/nav_debug"
+            android:icon="@drawable/ic_bug_report"
+            android:title="Debug" />
+        
+        <item
+            android:id="@+id/nav_run_agent_now"
+            android:icon="@drawable/ic_run"
+            android:title="Run Agent Now" />
+    </group>
+    
+</menu>
+

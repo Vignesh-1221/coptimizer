@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    
+    <item
+        android:id="@+id/action_toggle_whitelist"
+        android:title="Toggle Whitelist"
+        android:icon="@drawable/ic_whitelist"
+        app:showAsAction="never" />
+    
+    <item
+        android:id="@+id/action_mark_suspicious"
+        android:title="Mark Suspicious"
+        android:icon="@drawable/ic_warning"
+        app:showAsAction="never" />
+    
+    <item
+        android:id="@+id/action_view_evidence"
+        android:title="View Evidence"
+        android:icon="@drawable/ic_evidence"
+        app:showAsAction="never" />
+    
+    <item
+        android:id="@+id/action_edit_notes"
+        android:title="Edit Notes"
+        android:icon="@drawable/ic_edit"
+        app:showAsAction="never" />
+        
+</menu>
